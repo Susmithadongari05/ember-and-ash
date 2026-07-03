@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember & Ash — Live-Fire Dining</title>
+<meta name="description" content="Ember & Ash is a one-Michelin-star restaurant devoted entirely to live-fire cooking. Fourteen seats, one open hearth, no compromise.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader">
+  <div class="preloader__mark">
+    <svg viewBox="0 0 100 100" class="preloader__ember">
+      <path d="M50 10 C 30 40, 25 55, 40 75 C 30 68, 28 55, 35 48 C 33 62, 45 75, 55 75 C 70 75, 78 62, 72 45 C 78 50, 80 58, 78 65 C 88 50, 82 25, 65 15 C 70 28, 65 35, 58 32 C 62 22, 58 14, 50 10 Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+    </svg>
+    <span>EMBER &amp; ASH</span>
+  </div>
+  <div class="preloader__bar"><span></span></div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor" id="cursor"></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__brand">Ember <span>&amp;</span> Ash</a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#about"><span>About</span></a>
+      <a href="#chef"><span>Chef</span></a>
+      <a href="#dishes"><span>Dishes</span></a>
+      <a href="#gallery"><span>Gallery</span></a>
+      <a href="#menu"><span>Menu</span></a>
+      <a href="#reviews"><span>Reviews</span></a>
+      <a href="#contact"><span>Contact</span></a>
+    </nav>
+
+    <a href="#reserve" class="nav__cta">Reserve</a>
+
+    <button class="nav__burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav>
+    <a href="#about">About</a>
+    <a href="#chef">Chef</a>
+    <a href="#dishes">Dishes</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#menu">Menu</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#reserve">Reserve</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__bg">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1920&q=80" alt="Open hearth live-fire cooking at Ember & Ash">
+    <div class="hero__overlay"></div>
+    <canvas id="emberCanvas" class="hero__embers"></canvas>
+  </div>
+
+  <div class="hero__content">
+    <p class="hero__eyebrow reveal-line">One Michelin Star &nbsp;·&nbsp; Fourteen Seats &nbsp;·&nbsp; One Open Flame</p>
+    <h1 class="hero__title">
+      <span class="line"><span class="word">Ember</span></span>
+      <span class="line"><span class="word italic">&amp; Ash</span></span>
+    </h1>
+    <p class="hero__sub reveal-line">Every dish crosses an open flame before it reaches your table. Nothing else touches it.</p>
+    <div class="hero__actions reveal-line">
+      <a href="#reserve" class="btn btn--ember">Reserve a Table</a>
+      <a href="#menu" class="btn btn--ghost">View Tasting Menu</a>
+    </div>
+  </div>
+
+  <div class="hero__scroll">
+    <span>Scroll</span>
+    <div class="hero__scroll-line"><i></i></div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE STRIP ============ -->
+<div class="marquee">
+  <div class="marquee__track">
+    <span>Wood &amp; Charcoal</span><span>·</span>
+    <span>One Star, Michelin Guide</span><span>·</span>
+    <span>Open Hearth Kitchen</span><span>·</span>
+    <span>Seasonal &amp; Foraged</span><span>·</span>
+    <span>Fourteen Seats Only</span><span>·</span>
+    <span>Wood &amp; Charcoal</span><span>·</span>
+    <span>One Star, Michelin Guide</span><span>·</span>
+    <span>Open Hearth Kitchen</span><span>·</span>
+    <span>Seasonal &amp; Foraged</span><span>·</span>
+    <span>Fourteen Seats Only</span><span>·</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="about__inner">
+    <div class="about__media reveal-up">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="The dining room at Ember & Ash">
+      <div class="about__media-frame"></div>
+    </div>
+
+    <div class="about__content">
+      <p class="eyebrow reveal-up">The Philosophy</p>
+      <h2 class="reveal-up">We cook with <em>one</em> ingredient no menu can name: fire.</h2>
+      <p class="about__lead reveal-up">Ember &amp; Ash has no induction burner, no combi oven, no shortcut. Everything that leaves our kitchen has crossed oak, apple-wood, or binchotan charcoal — coaxed, never rushed, by a kitchen that reads flame the way others read a thermometer.</p>
+      <p class="reveal-up">Founded in 2018 by Chef Mateo Rourke, the restaurant seats fourteen guests a night around a single U-shaped counter facing the hearth. There is no pass, no expediter, no distance between the fire and the plate in front of you.</p>
+
+      <div class="stats">
+        <div class="stat reveal-up">
+          <span class="stat__num" data-count="8">0</span>
+          <span class="stat__label">Years of Craft</span>
+        </div>
+        <div class="stat reveal-up">
+          <span class="stat__num" data-count="1">0</span>
+          <span class="stat__label">Michelin Star</span>
+        </div>
+        <div class="stat reveal-up">
+          <span class="stat__num" data-count="14">0</span>
+          <span class="stat__label">Seats Nightly</span>
+        </div>
+        <div class="stat reveal-up">
+          <span class="stat__num" data-count="112">0</span>
+          <span class="stat__label">Dishes Perfected</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><span></span></div>
+
+<!-- ============ CHEF ============ -->
+<section class="chef" id="chef">
+  <div class="chef__inner">
+    <div class="chef__content">
+      <p class="eyebrow reveal-up">The Chef</p>
+      <h2 class="reveal-up">Mateo Rourke</h2>
+      <p class="chef__quote reveal-up">"A flame is not a tool you control. It's a collaborator you learn to listen to."</p>
+      <p class="reveal-up">Trained under three Michelin-starred kitchens in Lyon and San Sebastián before returning home to build a restaurant with no boundary between the cooking and the room. Mateo has spent eight years refining a single, uncompromising idea: that heat, wood, and time are the only seasoning a truly great ingredient needs.</p>
+
+      <ul class="chef__achievements reveal-up">
+        <li><span>2024</span> Michelin Guide — One Star</li>
+        <li><span>2023</span> Eater National — Restaurant of the Year, Finalist</li>
+        <li><span>2021</span> James Beard Award — Best Chef, Semifinalist</li>
+        <li><span>2018</span> Ember &amp; Ash Opens Its Doors</li>
+      </ul>
+    </div>
+
+    <div class="chef__media reveal-up">
+      <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=1000&q=80" alt="Chef Mateo Rourke tending the open hearth">
+      <div class="chef__badge">
+        <svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="29" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+        <span>MICHELIN<br>2024</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SIGNATURE DISHES ============ -->
+<section class="dishes" id="dishes">
+  <div class="section-head">
+    <p class="eyebrow reveal-up">Signature Dishes</p>
+    <h2 class="reveal-up">What the fire is known for</h2>
+  </div>
+
+  <div class="dishes__grid">
+    <article class="dish reveal-up">
+      <div class="dish__media">
+        <img src="https://images.unsplash.com/photo-1432139509613-5c4255815697?auto=format&fit=crop&w=900&q=80" alt="Applewood-smoked duck breast">
+      </div>
+      <div class="dish__info">
+        <h3>Applewood Duck</h3>
+        <p>Smoked duck breast, blood orange, charred fennel, duck-fat crumb</p>
+        <span class="dish__price">$58</span>
+      </div>
+    </article>
+
+    <article class="dish reveal-up">
+      <div class="dish__media">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Binchotan grilled wagyu">
+      </div>
+      <div class="dish__info">
+        <h3>Binchotan Wagyu</h3>
+        <p>Charcoal-grilled A5 wagyu, ember-ash butter, roasted bone marrow</p>
+        <span class="dish__price">$96</span>
+      </div>
+    </article>
+
+    <article class="dish reveal-up">
+      <div class="dish__media">
+        <img src="https://images.unsplash.com/photo-1548940740-204726a19be3?auto=format&fit=crop&w=900&q=80" alt="Oak-fired turbot">
+      </div>
+      <div class="dish__info">
+        <h3>Oak-Fired Turbot</h3>
+        <p>Whole turbot over oak embers, brown butter, sea herbs</p>
+        <span class="dish__price">$64</span>
+      </div>
+    </article>
+
+    <article class="dish reveal-up">
+      <div class="dish__media">
+        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=80" alt="Embered heirloom beetroot">
+      </div>
+      <div class="dish__info">
+        <h3>Embered Beetroot</h3>
+        <p>Heirloom beetroot roasted in ash, goat curd, toasted hazelnut</p>
+        <span class="dish__price">$34</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="divider"><span></span></div>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="section-head">
+    <p class="eyebrow reveal-up">The Room &amp; The Fire</p>
+    <h2 class="reveal-up">A closer look</h2>
+  </div>
+
+  <div class="gallery__grid">
+    <div class="gallery__item gallery__item--tall reveal-up"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Open hearth flames"></div>
+    <div class="gallery__item reveal-up"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" alt="Plated tasting course"></div>
+    <div class="gallery__item reveal-up"><img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=900&q=80" alt="Dining counter facing the hearth"></div>
+    <div class="gallery__item gallery__item--tall reveal-up"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=80" alt="Fresh seasonal ingredients"></div>
+    <div class="gallery__item reveal-up"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Ember & Ash interior"></div>
+    <div class="gallery__item reveal-up"><img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=900&q=80" alt="Wine pairing pour"></div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="section-head">
+    <p class="eyebrow reveal-up">The Menu</p>
+    <h2 class="reveal-up">Tasting menus, built around the fire</h2>
+  </div>
+
+  <div class="menu__tabs reveal-up">
+    <button class="menu__tab active" data-tab="tasting">Tasting Menu</button>
+    <button class="menu__tab" data-tab="alacarte">À La Carte</button>
+    <button class="menu__tab" data-tab="wine">Wine Pairing</button>
+  </div>
+
+  <div class="menu__panels">
+    <div class="menu__panel active" data-panel="tasting">
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">I</div>
+        <div class="menu-card__body">
+          <h4>Embered Bread &amp; Cultured Butter</h4>
+          <p>Hearth-baked sourdough, smoked butter, flaked salt</p>
+        </div>
+      </div>
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">II</div>
+        <div class="menu-card__body">
+          <h4>Embered Heirloom Beetroot</h4>
+          <p>Goat curd, toasted hazelnut, beet ash</p>
+        </div>
+      </div>
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">III</div>
+        <div class="menu-card__body">
+          <h4>Oak-Fired Turbot</h4>
+          <p>Brown butter, sea herbs, charred citrus</p>
+        </div>
+      </div>
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">IV</div>
+        <div class="menu-card__body">
+          <h4>Binchotan Wagyu</h4>
+          <p>Ember-ash butter, roasted bone marrow</p>
+        </div>
+      </div>
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">V</div>
+        <div class="menu-card__body">
+          <h4>Smoked Chocolate &amp; Malted Ash</h4>
+          <p>Fire-toasted milk skin, burnt honey</p>
+        </div>
+      </div>
+      <div class="menu__price reveal-up">Eight Courses &nbsp;·&nbsp; $185 per guest</div>
+    </div>
+
+    <div class="menu__panel" data-panel="alacarte">
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">01</div>
+        <div class="menu-card__body"><h4>Applewood Duck</h4><p>Blood orange, charred fennel</p></div>
+        <span class="menu-card__price">$58</span>
+      </div>
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">02</div>
+        <div class="menu-card__body"><h4>Oak-Fired Turbot</h4><p>Brown butter, sea herbs</p></div>
+        <span class="menu-card__price">$64</span>
+      </div>
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">03</div>
+        <div class="menu-card__body"><h4>Binchotan Wagyu</h4><p>Ember-ash butter, bone marrow</p></div>
+        <span class="menu-card__price">$96</span>
+      </div>
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">04</div>
+        <div class="menu-card__body"><h4>Embered Beetroot</h4><p>Goat curd, hazelnut</p></div>
+        <span class="menu-card__price">$34</span>
+      </div>
+    </div>
+
+    <div class="menu__panel" data-panel="wine">
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">01</div>
+        <div class="menu-card__body"><h4>Classic Pairing</h4><p>Five pours, Old World focus</p></div>
+        <span class="menu-card__price">$95</span>
+      </div>
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">02</div>
+        <div class="menu-card__body"><h4>Reserve Pairing</h4><p>Five pours, rare &amp; small-production</p></div>
+        <span class="menu-card__price">$165</span>
+      </div>
+      <div class="menu-card reveal-up">
+        <div class="menu-card__num">03</div>
+        <div class="menu-card__body"><h4>Sommelier's Choice</h4><p>Eight pours, built tableside</p></div>
+        <span class="menu-card__price">$210</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><span></span></div>
+
+<!-- ============ REVIEWS ============ -->
+<section class="reviews" id="reviews">
+  <div class="section-head">
+    <p class="eyebrow reveal-up">Guests &amp; Critics</p>
+    <h2 class="reveal-up">In their words</h2>
+  </div>
+
+  <div class="reviews__track">
+    <div class="review reveal-up">
+      <div class="review__stars">★★★★★</div>
+      <p>"The most honest cooking I've had in years — nothing on the plate that fire didn't earn its place through."</p>
+      <span class="review__name">Michelin Guide</span>
+    </div>
+    <div class="review reveal-up">
+      <div class="review__stars">★★★★★</div>
+      <p>"Fourteen seats, one hearth, zero distance between the flame and your fork. Reserve months ahead."</p>
+      <span class="review__name">Eater National</span>
+    </div>
+    <div class="review reveal-up">
+      <div class="review__stars">★★★★★</div>
+      <p>"An anniversary dinner we're still talking about. The turbot alone was worth the drive."</p>
+      <span class="review__name">Priya &amp; Daniel, Guests</span>
+    </div>
+    <div class="review reveal-up">
+      <div class="review__stars">★★★★★</div>
+      <p>"Chef Rourke treats fire like a fifth taste. Every course proved it."</p>
+      <span class="review__name">The Local Table</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESERVATION ============ -->
+<section class="reserve" id="reserve">
+  <div class="reserve__inner">
+    <div class="reserve__content">
+      <p class="eyebrow reveal-up">Reservations</p>
+      <h2 class="reveal-up">Fourteen seats. One seating. Every night.</h2>
+      <p class="reveal-up">We hold a small number of tables for walk-in requests, but the counter is best secured in advance. Parties of six or more, please contact us directly.</p>
+    </div>
+
+    <form class="reserve__form reveal-up" id="reserveForm">
+      <div class="form-row">
+        <div class="form-field">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" required placeholder="Jordan Ellis">
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="jordan@email.com">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" required placeholder="+1 (555) 000-0000">
+        </div>
+        <div class="form-field">
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests" required>
+            <option value="">Select</option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5 Guests</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div class="form-field">
+          <label for="time">Time</label>
+          <select id="time" name="time" required>
+            <option value="">Select</option>
+            <option>6:00 PM</option>
+            <option>6:30 PM</option>
+            <option>7:00 PM</option>
+            <option>7:30 PM</option>
+            <option>8:00 PM</option>
+            <option>8:30 PM</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="notes">Occasion or Dietary Notes</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Anniversary, allergies, seating preference…"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--ember btn--full">Request Table</button>
+      <p class="reserve__note" id="formNote">We confirm every request by phone within 24 hours.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ MAP ============ -->
+<section class="location" id="location">
+  <div class="location__map">
+    <iframe
+      src="https://www.google.com/maps?q=Ember%20%26%20Ash%20Restaurant%2C%20118%20Kettle%20Row%2C%20New%20York%2C%20NY&output=embed"
+      width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade" title="Ember & Ash location map">
+    </iframe>
+  </div>
+  <div class="location__card reveal-up">
+    <p class="eyebrow">Find Us</p>
+    <h3>118 Kettle Row, New York, NY 10012</h3>
+    <p>Tucked behind an unmarked door. Look for the flame etched into the stone.</p>
+    <a href="https://www.google.com/maps?q=118+Kettle+Row+New+York+NY" target="_blank" rel="noopener" class="btn btn--ghost btn--small">Get Directions</a>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact__inner">
+    <div class="contact__col reveal-up">
+      <p class="eyebrow">Hours</p>
+      <p>Tuesday – Saturday<br>6:00 PM – 11:00 PM</p>
+      <p class="muted">Closed Sunday &amp; Monday</p>
+    </div>
+    <div class="contact__col reveal-up">
+      <p class="eyebrow">Reach Us</p>
+      <p><a href="tel:+12125550118">+1 (212) 555-0118</a></p>
+      <p><a href="mailto:table@emberandash.com">table@emberandash.com</a></p>
+    </div>
+    <div class="contact__col reveal-up">
+      <p class="eyebrow">Follow</p>
+      <p><a href="#">Instagram</a></p>
+      <p><a href="#">The Michelin Guide</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <a href="#home" class="footer__brand">Ember <span>&amp;</span> Ash</a>
+    <p class="footer__tag">Live-fire dining. One flame, no compromise.</p>
+
+    <div class="footer__cols">
+      <div>
+        <h5>Visit</h5>
+        <a href="#about">About</a>
+        <a href="#chef">The Chef</a>
+        <a href="#menu">Menu</a>
+      </div>
+      <div>
+        <h5>Book</h5>
+        <a href="#reserve">Reservations</a>
+        <a href="#location">Directions</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <form class="footer__newsletter" id="newsletterForm">
+          <input type="email" placeholder="Your email" required>
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 Ember &amp; Ash. All rights reserved.</span>
+    <span>118 Kettle Row, New York, NY</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
