@@ -10,7 +10,7 @@ https://susmithadongari05.github.io/ember-and-ash/
 
 ## 📸 Preview
 
-(Add a screenshot here later)
+(![Ember & Ash](preview.png))
 
 ---
 
